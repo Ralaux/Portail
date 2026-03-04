@@ -1,0 +1,6 @@
+services:
+  portal:
+    build: .
+    ports:
+      - "4000:80"
+    restart: always
